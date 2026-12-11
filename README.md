@@ -1,4 +1,67 @@
 # Ainseba recrute des closers
+voici le visuel du site 
+AINSEBA ABDELKARIM
+Le partenariatProfil recherchéCandidater
+RECRUTEMENT • PARTENARIAT COMMERCIAL
+Tu es closer ? Construisons un partenariat.
+Je recherche des closers indépendants et motivés pour échanger autour de collaborations commerciales et du développement d'offres numériques.
+
+Proposer ma candidature
+Découvrir le partenariat
+Un partenariat fondé sur la confiance
+L'objectif est de travailler avec des personnes capables d'accompagner les prospects avec sérieux, d'écouter leurs besoins et de présenter une offre de façon claire et honnête.
+
+🤝
+Collaboration indépendante
+Un échange professionnel entre partenaires, avec des responsabilités et des conditions définies ensemble avant le démarrage.
+
+📞
+Échanges avec les prospects
+Qualifier les besoins, répondre aux questions et accompagner les prospects dans leur décision, sans pression ni promesse trompeuse.
+
+📈
+Développement commun
+Construire une collaboration durable autour d'objectifs commerciaux, d'un suivi clair et d'une communication régulière.
+
+Le profil recherché
+Tu peux me contacter si tu possèdes déjà de l'expérience ou si tu souhaites présenter tes compétences et ta motivation.
+
+01 — Communication
+Tu sais écouter, poser les bonnes questions et communiquer avec professionnalisme.
+
+02 — Esprit commercial
+Tu es organisé, persévérant et à l'aise dans la relation client et la vente-conseil.
+
+03 — Fiabilité
+Tu respectes les engagements, la confidentialité et les prospects que tu accompagnes.
+
+Rejoins la discussion
+Présente ton expérience, tes disponibilités et ta manière de travailler. Je te recontacterai pour échanger sur les possibilités de partenariat.
+
+Nom et prénom
+Adresse e-mail
+Téléphone
+Expérience en closing
+Message
+Envoyer ma candidature par e-mail
+Le bouton prépare un e-mail dans ton application de messagerie. Aucun formulaire n'est stocké sur ce site.
+
+Contact direct
+Pour proposer un partenariat ou poser une question, contacte-moi directement.
+
+Par e-mail
+moncompteauxaffaires@gmail.com
+
+abdelkaainseba@yahoo.fr
+
+Par téléphone
++33 6 63 25 34 30
+
+Merci de préciser que tu me contactes au sujet du partenariat closing.
+
+© Ainseba Abdelkarim — Partenariat closing. Tous droits réservés.
+Les modalités, missions, rémunérations et conditions de collaboration seront discutées et convenues par écrit avant tout engagement. Aucun revenu ni volume de ventes n'est garanti.
+
 
 Page de présentation pour un partenariat commercial avec Ainseba Abdelkarim.
 
